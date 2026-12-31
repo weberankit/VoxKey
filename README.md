@@ -1,6 +1,6 @@
 # VoiceKeys
 
-**Offline voice typing and live computer audio captions for Ubuntu.** Dictate into a text field, or follow a lecture through headphones and save the transcript. VoiceKeys runs [TinyASR](https://huggingface.co/TelegramMessenger/TinyASR) on your CPU and supports English and Hindi in Devanagari.
+**Offline voice typing and live computer audio captions for Ubuntu.** Dictate into a text field, or follow a lecture through headphones and save the transcript. VoiceKeys runs [TinyASR](https://huggingface.co/TelegramMessenger/TinyASR) on your CPU and supports many (default English and Hindi in Devanagari).
 
 **Ubuntu preview** · Ubuntu 24.04 · GNOME on Wayland · Intel or AMD 64-bit · Python 3.12
 
